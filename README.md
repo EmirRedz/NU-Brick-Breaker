@@ -15,12 +15,22 @@ A collection of tiny 5-second games that play one after another, faster and fast
 3. Win and you get 1 point and the game gets a little faster. Lose and you lose 1 of your 3 lives.
 4. With no lives left it's game over. Press **R** to play again.
 
-The two example mini-games:
+The mini-games in the pack so far. Each one is a folder in `Assets/MiniGames/`, so open any of them to see how it works:
 
 | Mini-game | Input | How to win |
 |---|---|---|
 | **Dodge!** | A / D or ← / → | Don't touch a falling spike for 5 seconds |
 | **Click!** | Mouse | Click the bouncing target 3 times before time runs out |
+| **Mash!** | Space | Press Space 10 times to blow up the balloon |
+| **Stop!** | Space | Press Space while the needle is over the green zone |
+| **Catch!** | A / D or ← / → | Move the basket under the falling apple |
+| **Jump!** | Space | Jump over every crate for 5 seconds |
+| **Copy!** | Arrow keys or WASD | Press the three arrows in order. A wrong key loses |
+| **Pop!** | Mouse | Click all five balloons |
+| **Drag!** | Mouse | Drag the bone onto the dog |
+| **Avoid!** | Mouse | Your dot follows the mouse. Don't touch a red bar for 5 seconds |
+| **Shake!** | Mouse | Shake the mouse left and right until all three apples fall |
+| **Shoot!** | Mouse + Space | Aim the cannon with the mouse and press Space to hit the duck |
 
 ## Make your own mini-game
 

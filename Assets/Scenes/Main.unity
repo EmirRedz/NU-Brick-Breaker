@@ -607,7 +607,7 @@ Canvas:
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
   m_VertexColorAlwaysGammaSpace: 0
-  m_AdditionalShaderChannelsFlag: 0
+  m_AdditionalShaderChannelsFlag: 25
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
   m_SortingOrder: 0
@@ -794,7 +794,7 @@ MonoBehaviour:
   m_spriteAsset: {fileID: 0}
   m_tintAllSprites: 0
   m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: 0
+  m_TextStyleHashCode: -1183493901
   m_overrideHtmlColors: 0
   m_faceColor:
     serializedVersion: 2
@@ -1529,6 +1529,16 @@ MonoBehaviour:
   miniGames:
   - {fileID: 8245927534302860999, guid: 94679a6eb766c4d9cb575271274995b8, type: 3}
   - {fileID: 4237197233013225719, guid: b74aa7ad73b7f413388b2cc134a1f44c, type: 3}
+  - {fileID: 8246489825422860461, guid: 1e5aab6d2b4ef4175a30d7ad0ba4fb43, type: 3}
+  - {fileID: 6080694190505724322, guid: b96a826991ed24aa6ad048c24ee687ce, type: 3}
+  - {fileID: 5847853749026033042, guid: 022820c1e0ce044e6b5402143bdb3019, type: 3}
+  - {fileID: 3978761863546767867, guid: 4263c557a514048c2b4bb5c6708e2766, type: 3}
+  - {fileID: 912945592361686367, guid: 9513f7297475b4814b3bd0e3d8265179, type: 3}
+  - {fileID: 7145663163753250913, guid: 0c2d6270c796448c08b5f2aa413074a5, type: 3}
+  - {fileID: 3010055403138075528, guid: 5594e1be937c04f8293a066c70628f13, type: 3}
+  - {fileID: 7668399792810144835, guid: 8400ddca14bd64b4fbf67c905ec2b72e, type: 3}
+  - {fileID: 5113515380325653557, guid: 5e8270c6aa9b8470cb5510fc9399aa70, type: 3}
+  - {fileID: 2639221664908593877, guid: 05822bfb65bb14b759f849ed47f27f60, type: 3}
   lives: 3
   introTime: 1.2
   resultTime: 0.8
@@ -1638,7 +1648,7 @@ MonoBehaviour:
   m_spriteAsset: {fileID: 0}
   m_tintAllSprites: 0
   m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: 0
+  m_TextStyleHashCode: -1183493901
   m_overrideHtmlColors: 0
   m_faceColor:
     serializedVersion: 2
@@ -1775,7 +1785,7 @@ MonoBehaviour:
   m_spriteAsset: {fileID: 0}
   m_tintAllSprites: 0
   m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: 0
+  m_TextStyleHashCode: -1183493901
   m_overrideHtmlColors: 0
   m_faceColor:
     serializedVersion: 2
@@ -1912,7 +1922,7 @@ MonoBehaviour:
   m_spriteAsset: {fileID: 0}
   m_tintAllSprites: 0
   m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: 0
+  m_TextStyleHashCode: -1183493901
   m_overrideHtmlColors: 0
   m_faceColor:
     serializedVersion: 2
