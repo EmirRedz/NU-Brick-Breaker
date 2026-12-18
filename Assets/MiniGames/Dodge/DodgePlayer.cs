@@ -1,5 +1,4 @@
 using UnityEngine;
-using UnityEngine.InputSystem;
 
 // DODGE! The player: moves left and right with A / D or the arrow keys.
 // Good example for: moving with the keyboard.
@@ -13,13 +12,13 @@ public class DodgePlayer : MonoBehaviour
     void Update()
     {
         // -1 = left, 1 = right, 0 = stand still.
-        // isPressed is true the whole time the key is held down, which is what we want for walking.
+        // GetKey is true the whole time the key is held down, which is what we want for walking.
         float move = 0f;
-        if (Keyboard.current.aKey.isPressed || Keyboard.current.leftArrowKey.isPressed)
+        if (Input.GetKey(KeyCode.A) || Input.GetKey(KeyCode.LeftArrow))
         {
             move = -1f;
         }
-        if (Keyboard.current.dKey.isPressed || Keyboard.current.rightArrowKey.isPressed)
+        if (Input.GetKey(KeyCode.D) || Input.GetKey(KeyCode.RightArrow))
         {
             move = 1f;
         }

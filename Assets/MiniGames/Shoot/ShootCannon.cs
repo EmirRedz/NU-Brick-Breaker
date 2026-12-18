@@ -1,5 +1,4 @@
 using UnityEngine;
-using UnityEngine.InputSystem;
 
 // SHOOT! The cannon follows the mouse and shoots when you press Space.
 // Good example for: using the mouse and the keyboard together, and for shooting.
@@ -12,13 +11,14 @@ public class ShootCannon : MonoBehaviour
     void Update()
     {
         // Follow the mouse left and right. We only change x, so the cannon stays at the bottom.
-        Vector2 mouse = Camera.main.ScreenToWorldPoint(Mouse.current.position.ReadValue());
+        Vector2 mouse = Camera.main.ScreenToWorldPoint(Input.mousePosition);
         Vector3 position = transform.position;
         position.x = Mathf.Clamp(mouse.x, -limitX, limitX);
         transform.position = position;
 
-        // One press = one bullet. There is no limit on how many you can shoot.
-        if (Keyboard.current.spaceKey.wasPressedThisFrame)
+        // GetKeyDown is true once per press, so one press = one bullet.
+        // There is no limit on how many you can shoot.
+        if (Input.GetKeyDown(KeyCode.Space))
         {
             // A bit above the cannon, so the bullet comes out of the barrel
             Vector3 spawnPosition = transform.position + new Vector3(0f, 0.8f, 0f);

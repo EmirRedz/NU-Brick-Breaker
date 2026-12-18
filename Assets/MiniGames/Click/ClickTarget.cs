@@ -1,5 +1,4 @@
 using UnityEngine;
-using UnityEngine.InputSystem;
 
 // CLICK! The target bounces around the screen. Click it 3 times to win.
 // There is no Lose() here: winOnTimeout is not ticked on Click.prefab, so running out of
@@ -53,12 +52,12 @@ public class ClickTarget : MonoBehaviour
         position.y = Mathf.Clamp(position.y, -limitY, limitY);
         transform.position = position;
 
-        // Was the target clicked?
-        if (Mouse.current.leftButton.wasPressedThisFrame)
+        // Was the target clicked? 0 is the left mouse button.
+        if (Input.GetMouseButtonDown(0))
         {
             // The mouse position is in pixels on the screen, but our objects live in world units.
             // ScreenToWorldPoint turns one into the other.
-            Vector2 mouse = Camera.main.ScreenToWorldPoint(Mouse.current.position.ReadValue());
+            Vector2 mouse = Camera.main.ScreenToWorldPoint(Input.mousePosition);
             // Is the mouse inside our collider?
             if (col.OverlapPoint(mouse))
             {

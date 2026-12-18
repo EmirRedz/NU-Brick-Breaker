@@ -1,5 +1,4 @@
 using UnityEngine;
-using UnityEngine.InputSystem;
 
 // YOUR MINI-GAME
 // 1. Make a new folder: Assets/MiniGames/<YourGameName>/
@@ -13,17 +12,20 @@ using UnityEngine.InputSystem;
 // your team name. The class name below must be the same as the file name.
 //
 // READING INPUT
-// Keyboard: Keyboard.current.spaceKey.wasPressedThisFrame
-// Mouse:    Mouse.current.leftButton.wasPressedThisFrame
-// wasPressedThisFrame = true once per press (jump, shoot, click)
-// isPressed           = true the whole time it is held down (walking, dragging)
+// True once per press (jump, shoot, click):
+//   Keyboard: Input.GetKeyDown(KeyCode.Space)
+//   Mouse:    Input.GetMouseButtonDown(0)        0 = left button, 1 = right button
+// True the whole time it is held down (walking, dragging):
+//   Keyboard: Input.GetKey(KeyCode.A)
+//   Mouse:    Input.GetMouseButton(0)
+// Where the mouse is, in world units:
+//   Camera.main.ScreenToWorldPoint(Input.mousePosition)
 //
 // WHERE TO LOOK FOR EXAMPLES
 // Move with the keyboard:      DodgePlayer.cs
-// Jump with physics:           JumpPlayer.cs
-// Follow the mouse:            AvoidDot.cs
 // Click on an object:          ClickTarget.cs
-// Drag an object:              DragBone.cs
+// Follow the mouse:            ShootCannon.cs
+// Shoot with a key:            ShootCannon.cs and ShootBullet.cs
 // Spawn objects on a timer:    SpikeSpawner.cs
 // Notice when objects touch:   Spike.cs
 public class MyMiniGame : MonoBehaviour

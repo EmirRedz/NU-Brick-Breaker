@@ -1,5 +1,4 @@
 using UnityEngine;
-using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 using TMPro;
@@ -91,7 +90,7 @@ public class MiniGameManager : MonoBehaviour
         if (state == State.Title)
         {
             // Title screen: wait for Space
-            if (Keyboard.current.spaceKey.wasPressedThisFrame)
+            if (Input.GetKeyDown(KeyCode.Space))
             {
                 StartIntro();
             }
@@ -143,7 +142,7 @@ public class MiniGameManager : MonoBehaviour
         }
         else if (state == State.GameOver)
         {
-            if (Keyboard.current.rKey.wasPressedThisFrame)
+            if (Input.GetKeyDown(KeyCode.R))
             {
                 // Load this same scene again, which resets everything to how it started
                 SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
@@ -188,8 +187,8 @@ public class MiniGameManager : MonoBehaviour
         // Pick a random mini-game, but not the same one twice in a row.
         // If we get the same one again, keep rolling until it's different. With only one game
         // in the list that would never end, so the loop is skipped when Length is 1.
-        // With whole numbers, Random.Range never returns the second number. So for a list of 12
-        // it gives 0 to 11, which are exactly the positions in the list.
+        // With whole numbers, Random.Range never returns the second number. So for a list of 3
+        // it gives 0, 1 or 2, which are exactly the positions in the list.
         int index = Random.Range(0, miniGames.Length);
         while (miniGames.Length > 1 && index == lastIndex)
         {
