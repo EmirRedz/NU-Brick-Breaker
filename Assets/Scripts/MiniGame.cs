@@ -10,7 +10,7 @@ public enum InputType { Keyboard, Mouse, Both }
 // Change the values in the Inspector, on your own prefab, not here in the code.
 public class MiniGame : MonoBehaviour
 {
-    // The big word shown before the game starts. Keep it short!
+    // The instruction word shown before the game starts. Keep it short!
     public string instruction = "Dodge!";
     // Tells the player which input to get ready
     public InputType input = InputType.Keyboard;

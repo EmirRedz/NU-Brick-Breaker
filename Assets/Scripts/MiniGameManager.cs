@@ -9,7 +9,7 @@ using TMPro;
 // a mini-game, but reading it shows you what happens around yours.
 //
 // One round goes like this:
-//   StartIntro()     -> shows the big word ("Dodge!")
+//   StartIntro()     -> shows the instruction word ("Dodge!")
 //   StartMiniGame()  -> spawns the mini-game prefab and starts the timer
 //   Win() or Lose()  -> called by the mini-game, or by the timer when time runs out
 //   EndMiniGame()    -> removes the mini-game and shows "Nice!" or "Miss!"
@@ -28,7 +28,7 @@ public class MiniGameManager : MonoBehaviour
     [Header("Rules")]
     // How many times the player can miss before it's game over
     public int lives = 3;
-    // How long the big word and the "Nice!" / "Miss!" message stay on screen, in seconds
+    // How long the instruction word and the "Nice!" / "Miss!" message stay on screen, in seconds
     public float introTime = 1.2f;
     public float resultTime = 0.8f;
     // Every win makes the game this much faster (0.05 = 5% of normal speed), up to maxSpeed
@@ -181,7 +181,7 @@ public class MiniGameManager : MonoBehaviour
         EndMiniGame("Miss!");
     }
 
-    // Pick the next mini-game and show its big word
+    // Pick the next mini-game and show its instruction word
     void StartIntro()
     {
         // Pick a random mini-game, but not the same one twice in a row.
